@@ -1,0 +1,20 @@
+{
+  "name": "freezegun",
+  "package": "freezegun",
+  "version": "1.0.0",
+  "title": "مكتبة freezegun — تجميد الوقت في الاختبارات للغة APL",
+  "description": "تجميد الوقت في الاختبارات. كلمات عربية للغة APL تلف حزمة freezegun.",
+  "entry": "freezegun_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "freezegun"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "freezegun"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-freezegun"
+}
