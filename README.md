@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة freezegun للغة APL
 
 تجميد الوقت في الاختبارات. كلمات عربية للغة APL تلف حزمة Python الحقيقية `freezegun`.
